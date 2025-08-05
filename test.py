@@ -1,4 +1,3 @@
-
 text = "Amsterdam is a beautiful city"
 text_low = text.lower()
 
@@ -21,12 +20,14 @@ print(my_dict)
 print("----------")
 
 new_list = []
-for x,y in my_dict.items():
+for x, y in my_dict.items():
     temp = {"char": x, "num": y}
     new_list.append(temp)
 
+
 def sort_on(items):
     return items["num"]
+
 
 new_list.sort(reverse=True, key=sort_on)
 print(new_list)
